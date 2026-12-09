@@ -1,0 +1,6 @@
+Fontes auto-hospedadas (todas sob a SIL Open Font License 1.1, uso livre):
+- Departure Mono (Helena Zhang / rektdeckard): https://github.com/rektdeckard/departure-mono
+- Commit Mono (Eigil Nikolajsen): https://commitmono.com
+- Newsreader (Production Type): https://fonts.google.com/specimen/Newsreader
+- Instrument Serif (Rodrigo Fuenzalida, Jordan Egstad): https://fonts.google.com/specimen/Instrument+Serif
+Subconjunto latin servido por @fontsource.
